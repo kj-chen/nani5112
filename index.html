@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+<title>Markmap</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+#mindmap {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+.markmap-dark {
+  background: #27272a;
+  color: white;
+}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/style.css">
+</head>
+<body>
+<svg id="mindmap"></svg>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/index.js"></script><script>(()=>{setTimeout(()=>{const{markmap:S,mm:Q}=window,$=new S.Toolbar;$.attach(Q);const I=$.render();I.setAttribute("style","position:absolute;bottom:20px;right:20px"),document.body.append(I)})})()</script><script>((l,U,M,R)=>{const N=l();window.mm=N.Markmap.create("svg#mindmap",(U||N.deriveOptions)(R),M),window.matchMedia("(prefers-color-scheme: dark)").matches&&document.documentElement.classList.add("markmap-dark")})(()=>window.markmap,null,{"content":"&#x96fb;&#x6d41;&#x8ff4;&#x8def;","children":[{"content":"&#x514b;&#x5e0c;&#x8377;&#x592b;&#x5b9a;&#x5f8b;","children":[{"content":"&#x96fb;&#x6d41;&#x5b9a;&#x5f8b; (Junction Rule)","children":[{"content":"&#x7bc0;&#x9ede;&#x6d41;&#x5165;&#x7e3d;&#x96fb;&#x6d41;&#x7b49;&#x65bc;&#x6d41;&#x51fa;&#x7e3d;&#x96fb;&#x6d41;","children":[],"payload":{"tag":"li","lines":"8,9"}},{"content":"&#x96fb;&#x8377;&#x5b88;&#x6046;&#x5b9a;&#x5f8b;&#x4e4b;&#x8868;&#x8ff0;","children":[],"payload":{"tag":"li","lines":"9,10"}},{"content":"&#x3a3;I<sub>in</sub> = &#x3a3;I<sub>out</sub>","children":[],"payload":{"tag":"li","lines":"10,11"}}],"payload":{"tag":"li","lines":"7,11"}},{"content":"&#x96fb;&#x58d3;&#x5b9a;&#x5f8b; (Loop Rule)","children":[{"content":"&#x5c01;&#x9589;&#x8def;&#x5f91;&#x96fb;&#x4f4d;&#x5dee;&#x4ee3;&#x6578;&#x548c;&#x7b49;&#x65bc;&#x96fb;&#x52d5;&#x52e2;&#x4ee3;&#x6578;&#x548c;","children":[],"payload":{"tag":"li","lines":"12,13"}},{"content":"&#x80fd;&#x91cf;&#x5b88;&#x6046;&#x5b9a;&#x5f8b;&#x4e4b;&#x8868;&#x8ff0;","children":[],"payload":{"tag":"li","lines":"13,14"}},{"content":"&#x3a3;&#x3b5; = &#x3a3;V<sub>i</sub>","children":[],"payload":{"tag":"li","lines":"14,15"}}],"payload":{"tag":"li","lines":"11,15"}},{"content":"&#x61c9;&#x7528;&#x76ee;&#x7684;","children":[{"content":"&#x5206;&#x6790;&#x7c21;&#x55ae;&#x8ff4;&#x8def;","children":[],"payload":{"tag":"li","lines":"16,17"}},{"content":"&#x89e3;&#x6c7a;&#x8907;&#x96dc;&#x591a;&#x96fb;&#x6e90;&#x8ff4;&#x8def;&#x554f;&#x984c;","children":[],"payload":{"tag":"li","lines":"17,18"}}],"payload":{"tag":"li","lines":"15,18"}}],"payload":{"tag":"li","lines":"6,18"}},{"content":"&#x7c21;&#x55ae;&#x76f4;&#x6d41;&#x96fb;&#x8def;","children":[{"content":"&#x96fb;&#x963b;&#x4e26;&#x806f;&#x96fb;&#x8def;","children":[{"content":"&#x96fb;&#x4f4d;&#x5dee;&#xff1a;&#x5404;&#x96fb;&#x963b;&#x5169;&#x7aef;&#x76f8;&#x7b49; (V<sub>1</sub>=V<sub>2</sub>=...)","children":[],"payload":{"tag":"li","lines":"20,21"}},{"content":"&#x96fb;&#x6d41;&#xff1a;&#x8207;&#x96fb;&#x963b;&#x6210;&#x53cd;&#x6bd4;","children":[],"payload":{"tag":"li","lines":"21,22"}},{"content":"&#x7b49;&#x6548;&#x96fb;&#x963b;&#xff1a;1/R<sub>p</sub> = &#x3a3;(1/R<sub>i</sub>)","children":[],"payload":{"tag":"li","lines":"22,23"}}],"payload":{"tag":"li","lines":"19,23"}},{"content":"&#x96fb;&#x963b;&#x4e32;&#x806f;&#x96fb;&#x8def;","children":[{"content":"&#x96fb;&#x6d41;&#xff1a;&#x5404;&#x96fb;&#x963b;&#x901a;&#x904e;&#x96fb;&#x6d41;&#x76f8;&#x7b49; (I<sub>1</sub>=I<sub>2</sub>=...)","children":[],"payload":{"tag":"li","lines":"24,25"}},{"content":"&#x96fb;&#x4f4d;&#x5dee;&#xff1a;&#x8207;&#x96fb;&#x963b;&#x6210;&#x6b63;&#x6bd4;","children":[],"payload":{"tag":"li","lines":"25,26"}},{"content":"&#x7b49;&#x6548;&#x96fb;&#x963b;&#xff1a;R<sub>s</sub> = &#x3a3;R<sub>i</sub>","children":[],"payload":{"tag":"li","lines":"26,27"}}],"payload":{"tag":"li","lines":"23,27"}}],"payload":{"tag":"li","lines":"18,27"}},{"content":"&#x89e3;&#x984c;&#x7bc4;&#x4f8b;&#x8207;&#x6280;&#x5de7;","children":[{"content":"&#x5148;&#x5047;&#x8a2d;&#x96fb;&#x6d41;&#x65b9;&#x5411;","children":[],"payload":{"tag":"li","lines":"28,29"}},{"content":"&#x806f;&#x7acb;&#x65b9;&#x7a0b;&#x7d44;&#x6c42;&#x89e3;&#x672a;&#x77e5;&#x6578;&#xff0c;&#x8ca0;&#x865f;&#x4ee3;&#x8868;&#x65b9;&#x5411;&#x985b;&#x5012;","children":[],"payload":{"tag":"li","lines":"29,30"}},{"content":"&#x5c0d;&#x7a31;&#x96fb;&#x8def;&#x5206;&#x6790;","children":[],"payload":{"tag":"li","lines":"30,31"}},{"content":"&#x5713;&#x5f62;&#x5747;&#x52fb;&#x5c0e;&#x7dda;&#x7b49;&#x6548;&#x96fb;&#x963b; (R=S(1-S)R<sub>0</sub>)","children":[],"payload":{"tag":"li","lines":"31,32"}}],"payload":{"tag":"li","lines":"27,32"}}],"payload":{"tag":"li","lines":"5,32"}},{"initialExpandLevel":1})</script>
+</body>
+</html>
